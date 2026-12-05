@@ -1,0 +1,85 @@
+@import "tailwindcss";
+
+@theme {
+  --color-primary: #059669;
+  --color-secondary: #16a34a;
+  --color-background: #f8fafc;
+  --color-surface: #ffffff;
+  --color-text: #0f172a;
+  --color-border: #e2e8f0;
+  --color-muted: #64748b;
+  --color-danger: #dc2626;
+  --color-warning: #f59e0b;
+  --font-sans: "Google Sans", "Kantumruy Pro", "Noto Sans Khmer", sans-serif;
+}
+
+html { background: var(--color-background); color: var(--color-text); }
+body { font-family: var(--font-sans); font-size: 16px; line-height: 1.7; letter-spacing: 0; }
+
+:focus-visible { outline: 3px solid var(--color-primary); outline-offset: 2px; }
+
+/* ---------- beaker ---------- */
+.beaker {
+  position: relative; width: 190px; height: 230px; margin: 0 auto;
+}
+.beaker-glass {
+  position: absolute; inset: 20px 0 0 0;
+  border: 4px solid #94a3b8; border-top: none;
+  border-radius: 6px 6px 36px 36px;
+  background: rgba(255,255,255,.55);
+  overflow: hidden;
+  transition: box-shadow .4s ease;
+}
+.beaker-rim {
+  position: absolute; top: 14px; left: -8px; right: -8px; height: 8px;
+  background: #94a3b8; border-radius: 999px;
+}
+.beaker.is-over .beaker-glass { box-shadow: 0 0 0 4px color-mix(in srgb, var(--color-primary) 35%, transparent); }
+.beaker.heat .beaker-glass { animation: heatglow 1.2s ease-in-out infinite; }
+.liquid {
+  position: absolute; left: 0; right: 0; bottom: 0;
+  transition: height .5s ease, background-color 1.6s ease;
+}
+.liquid::before {
+  content: ""; position: absolute; left: 0; right: 0; top: 0; height: 6px;
+  background: rgba(255,255,255,.45);
+}
+.bubble {
+  position: absolute; bottom: -12px; left: var(--x);
+  width: var(--s); height: var(--s); border-radius: 50%;
+  background: rgba(255,255,255,.8); border: 1px solid rgba(15,23,42,.18);
+  animation: rise var(--d) ease-in infinite; animation-delay: var(--delay);
+}
+.particle {
+  position: absolute; top: -8px; left: var(--x);
+  width: var(--s); height: var(--s); border-radius: 50%;
+  background: var(--pcolor); border: 1px solid rgba(15,23,42,.25);
+  animation: sink var(--d) ease-in forwards; animation-delay: var(--delay);
+}
+.steam {
+  position: absolute; top: 0; left: var(--x); width: 14px; height: 40px;
+  border-radius: 50%; background: rgba(148,163,184,.45); filter: blur(5px);
+  animation: steam 2s ease-out infinite; animation-delay: var(--delay);
+}
+.drop { animation: drop .5s ease-in; }
+
+@keyframes rise { 0% { transform: translateY(0) scale(.6); opacity: 0; } 15% { opacity: 1; } 100% { transform: translateY(-120px) scale(1); opacity: 0; } }
+@keyframes sink { 0% { transform: translateY(0); opacity: 0; } 20% { opacity: 1; } 100% { transform: translateY(var(--fall)); opacity: 1; } }
+@keyframes steam { 0% { transform: translateY(20px) scaleY(.6); opacity: 0; } 30% { opacity: 1; } 100% { transform: translateY(-40px) scaleY(1.4); opacity: 0; } }
+@keyframes heatglow { 0%,100% { box-shadow: 0 0 10px 2px rgba(245,158,11,.35); } 50% { box-shadow: 0 0 30px 10px rgba(245,158,11,.75); } }
+@keyframes drop { 0% { transform: translateY(-40px); opacity: 0; } 100% { transform: translateY(0); opacity: 1; } }
+@keyframes pop { 0% { transform: scale(.94); opacity: 0; } 100% { transform: scale(1); opacity: 1; } }
+.pop { animation: pop .3s ease-out; }
+.skeleton { background: linear-gradient(90deg, #e2e8f0 25%, #f1f5f9 50%, #e2e8f0 75%); background-size: 200% 100%; animation: shimmer 1.2s infinite; border-radius: 12px; }
+@keyframes shimmer { to { background-position: -200% 0; } }
+
+@media (prefers-reduced-motion: reduce) {
+  .bubble, .steam, .beaker.heat .beaker-glass, .skeleton, .drop, .pop { animation: none !important; }
+  .particle { animation-duration: .01s !important; animation-delay: 0s !important; }
+  .liquid { transition-duration: .01s !important; }
+  .bubble { opacity: .8; bottom: 30%; }
+}
+
+@keyframes pagein { from { opacity: 0; transform: translateY(8px); } to { opacity: 1; transform: none; } }
+.page-in { animation: pagein .25s ease-out; }
+@media (prefers-reduced-motion: reduce) { .page-in { animation: none; } }
