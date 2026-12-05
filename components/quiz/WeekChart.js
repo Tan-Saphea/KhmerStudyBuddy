@@ -6,7 +6,7 @@ export default function WeekChart({ week }) {
   const total = week.reduce((s, d) => s + d.questions, 0);
   const summary = week.map((d) => `${d.label} ${d.questions}`).join(", ");
   return (
-    <svg viewBox={`0 0 ${W} ${H}`} role="img" aria-label={`សំណួរដែលបានធ្វើក្នុង ៧ ថ្ងៃចុងក្រោយ សរុប ${total}៖ ${summary}`} className="w-full">
+    <svg viewBox={`0 0 ${W} ${H}`} role="img" aria-label={`សំណួរដែលបានធ្វើក្នុង ៧ ថ្ងៃចុងក្រោយ សរុប ${total}៖ ${summary}`} className="mx-auto h-auto w-full max-w-lg">
       <line x1="0" x2={W} y1={H - bottom} y2={H - bottom} className="stroke-line" strokeWidth="2" />
       {week.map((d, i) => {
         const h = d.questions === 0 ? 3 : Math.max(8, (d.questions / max) * (H - top - bottom));

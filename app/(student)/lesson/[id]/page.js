@@ -1,9 +1,10 @@
 import Link from "next/link";
 import { notFound } from "next/navigation";
-import { ArrowLeft, Bot, PenLine } from "lucide-react";
+import { ArrowLeft, PenLine } from "lucide-react";
 import Card from "@/components/ui/Card";
 import Badge from "@/components/ui/Badge";
 import RichText from "@/components/learn/RichText";
+import LessonTutor from "@/components/learn/LessonTutor";
 import { findLesson, listLessons } from "@/lib/services/quiz";
 
 const linkBtn = "btn-chunky focus-ring inline-flex min-h-11 items-center justify-center gap-2 rounded-2xl px-5 py-2 font-bold";
@@ -33,9 +34,7 @@ export default async function LessonPage({ params }) {
         <Link href={`/quiz?lesson=${lesson.id}`} className={`${linkBtn} flex-1 bg-primary text-white`}>
           <PenLine className="size-5" aria-hidden />ធ្វើលំហាត់
         </Link>
-        <Link href={`/tutor?course=${lesson.courseId}&lesson=${lesson.id}`} className={`${linkBtn} flex-1 border-2 border-line bg-surface text-ink`}>
-          <Bot className="size-5" aria-hidden />សួរគ្រូ AI
-        </Link>
+        <LessonTutor courseId={lesson.courseId} lessonId={lesson.id} lessonTitle={lesson.titleKm} />
       </div>
     </div>
   );

@@ -1,7 +1,7 @@
 import { requireUser, readJson, handleError, toCount } from "@/lib/services/http";
 import { generateQuiz } from "@/lib/services/quiz";
 
-export const maxDuration = 60;
+export const maxDuration = 120;
 
 export async function POST(request) {
   const auth = await requireUser();

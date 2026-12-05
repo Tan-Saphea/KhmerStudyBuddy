@@ -23,7 +23,14 @@ const STARTERS = {
 
 const ERROR_TEXT = "មិនអាចទទួលចម្លើយពីគ្រូ AI បានទេ សូមព្យាយាមម្ដងទៀត";
 
-export default function TutorChat({ defaultCourse, lessonId, initialQuestion = "" }) {
+const LESSON_STARTERS = [
+  "ពន្យល់មេរៀននេះឱ្យងាយយល់",
+  "តើចំណុចសំខាន់នៃមេរៀននេះជាអ្វី?",
+  "សូមឱ្យឧទាហរណ៍ដោះស្រាយមួយជាជំហានៗ",
+];
+
+/** `embedded` = compact version inside the lesson page's panel (no header, lesson-specific starters). */
+export default function TutorChat({ defaultCourse, lessonId, initialQuestion = "", embedded = false }) {
   const [course, setCourse] = useState(defaultCourse);
   const [messages, setMessages] = useState([]);
   const [input, setInput] = useState(initialQuestion);
@@ -32,7 +39,7 @@ export default function TutorChat({ defaultCourse, lessonId, initialQuestion = "
   const bottomRef = useRef(null);
 
   useEffect(() => {
-    bottomRef.current?.scrollIntoView({ behavior: "smooth", block: "end" });
+    bottomRef.current?.scrollIntoView({ behavior: "smooth", block: embedded ? "nearest" : "end" });
   }, [messages, busy, error]);
 
   async function ask(text, history = messages) {
@@ -83,8 +90,8 @@ export default function TutorChat({ defaultCourse, lessonId, initialQuestion = "
   const waiting = busy && !lastIsTutor || (busy && messages[messages.length - 1]?.content === "");
 
   return (
-    <div className="flex min-h-[calc(100vh-6rem)] flex-col gap-4 md:min-h-[calc(100vh-4rem)]">
-      <header className="flex flex-wrap items-center justify-between gap-2">
+    <div className={embedded ? "flex h-full min-h-0 flex-col" : "flex min-h-[calc(100vh-6rem)] flex-col gap-4 md:min-h-[calc(100vh-4rem)]"}>
+      {!embedded && <header className="flex flex-wrap items-center justify-between gap-2">
         <h1 className="text-2xl font-bold">គ្រូ AI</h1>
         <label className="flex items-center gap-2 font-semibold">
           <span className="sr-only">មុខវិជ្ជា</span>
@@ -93,16 +100,16 @@ export default function TutorChat({ defaultCourse, lessonId, initialQuestion = "
             {COURSES.map((c) => <option key={c.id} value={c.id}>{c.title}</option>)}
           </select>
         </label>
-      </header>
-      {lessonId && <p className="rounded-xl bg-primary/10 px-3 py-2 text-sm text-primary">មេរៀន៖ {lessonId}</p>}
+      </header>}
+      {lessonId && !embedded && <p className="rounded-xl bg-primary/10 px-3 py-2 text-sm text-primary">មេរៀន៖ {lessonId}</p>}
 
-      <div className="flex flex-1 flex-col gap-4 pb-28" aria-live="polite">
+      <div className={`flex flex-1 flex-col gap-4 ${embedded ? "min-h-0 overflow-y-auto p-4" : "pb-28"}`} aria-live="polite">
         {messages.length === 0 && (
           <div className="flex flex-col items-center gap-4 py-6 text-center">
             <Mascot className="size-20" />
             <p className="font-semibold">សួស្ដី! សួរសំណួរអ្វីក៏បាន ឬជ្រើសរើសមួយខាងក្រោម</p>
             <div className="grid w-full gap-2 sm:grid-cols-2">
-              {STARTERS[course].map((q) => (
+              {(embedded ? LESSON_STARTERS : STARTERS[course]).map((q) => (
                 <button key={q} onClick={() => ask(q)}
                   className="focus-ring min-h-11 rounded-2xl border-2 border-line bg-surface p-3 text-left transition-colors duration-150 hover:border-primary/60">
                   {q}
@@ -161,7 +168,7 @@ export default function TutorChat({ defaultCourse, lessonId, initialQuestion = "
 
       <form
         onSubmit={(e) => { e.preventDefault(); ask(input); }}
-        className="fixed inset-x-0 bottom-16 z-10 border-t border-line bg-surface p-3 md:bottom-0 md:left-64"
+        className={embedded ? "border-t border-line bg-surface p-3" : "fixed inset-x-0 bottom-16 z-10 border-t border-line bg-surface p-3 md:bottom-0 md:left-64"}
       >
         <div className="mx-auto flex max-w-3xl gap-2">
           <input value={input} onChange={(e) => setInput(e.target.value)} maxLength={4000} placeholder="សរសេរសំណួររបស់អ្នក..."
