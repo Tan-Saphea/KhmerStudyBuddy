@@ -59,7 +59,9 @@ export async function listQuestions(filter: { subjectId?: string; lessonId?: str
       (q) => (!filter.subjectId || q.subjectId === filter.subjectId) && (!filter.lessonId || q.lessonId === filter.lessonId),
     );
   }
-  return lean(QuestionModel.find(filter, { _id: 0, __v: 0 }).lean());
+  // Mongoose treats `{ field: undefined }` as `{ field: null }`, so drop unset filters.
+  const query = Object.fromEntries(Object.entries(filter).filter(([, v]) => v !== undefined));
+  return lean(QuestionModel.find(query, { _id: 0, __v: 0 }).lean());
 }
 
 export async function getQuestionsByIds(ids: string[]): Promise<QuestionData[]> {

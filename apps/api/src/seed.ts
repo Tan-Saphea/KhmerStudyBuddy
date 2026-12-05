@@ -20,6 +20,19 @@ try {
   process.exit(1);
 }
 
+// Safety: seeding wipes subjects/lessons/questions. Refuse to run in a database that holds other collections.
+const OURS = new Set(["subjects", "lessons", "questions", "users", "progresses"]);
+const existing = (await mongoose.connection.db!.listCollections().toArray()).map((c) => c.name);
+const foreign = existing.filter((n) => !OURS.has(n) && !n.startsWith("system."));
+if (foreign.length > 0 && !process.argv.includes("--force")) {
+  console.error(
+    `Refusing to seed "${mongoose.connection.name}": it contains collections this app does not own (${foreign.join(", ")}).\n` +
+      "Use a dedicated database name in MONGODB_URI, or pass --force if you are sure.",
+  );
+  await mongoose.disconnect();
+  process.exit(1);
+}
+
 await Promise.all([
   SubjectModel.deleteMany({}),
   LessonModel.deleteMany({}),
