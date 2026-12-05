@@ -1,0 +1,172 @@
+{
+ "lessons": [
+  {
+   "id": "m12-1-1",
+   "courseId": "math12",
+   "chapter": "ជំពូកទី១ លីមីត",
+   "order": 1,
+   "titleKm": "លីមីតនៃអនុគមន៍",
+   "titleEn": "Limits of Functions",
+   "bookPage": 2,
+   "pdfStart": 7,
+   "summaryKm": "លីមីតប្រាប់ថា ពេល $x$ ខិតជិត $a$ តម្លៃ $f(x)$ ខិតជិតតម្លៃអ្វី។",
+   "contentKm": "## លីមីតនៃអនុគមន៍ (Limit)\n\nយើងសរសេរ $\\lim_{x\\to a}f(x)=L$ ពេល $f(x)$ ខិតជិត $L$ តាមចិត្ត ដរាបណា $x$ ខិតជិត $a$ គ្រប់គ្រាន់។\n\n### ច្បាប់គណនា\n- $\\lim (f+g)=\\lim f+\\lim g$\n- $\\lim (f\\cdot g)=\\lim f\\cdot\\lim g$\n- $\\lim \\dfrac{f}{g}=\\dfrac{\\lim f}{\\lim g}$ ដែល $\\lim g\\neq 0$\n\n### ទម្រង់មិនកំណត់ $\\frac{0}{0}$\nត្រូវដាក់ជាកត្តារួច សម្រួល។ ឧទាហរណ៍៖\n$$\\lim_{x\\to 2}\\frac{x^2-4}{x-2}=\\lim_{x\\to 2}\\frac{(x-2)(x+2)}{x-2}=\\lim_{x\\to 2}(x+2)=4$$\n\n### លីមីតនៅអនន្ត\n$\\lim_{x\\to\\infty}\\dfrac{1}{x}=0$ ហើយ $\\lim_{x\\to\\infty}\\dfrac{3x^2+1}{x^2-5}=3$ (ចែកភាគយក និងភាគបែងនឹងស្វ័យគុណខ្ពស់បំផុត)។"
+  },
+  {
+   "id": "m12-1-2",
+   "courseId": "math12",
+   "chapter": "ជំពូកទី១ លីមីត",
+   "order": 2,
+   "titleKm": "ភាពជាប់នៃអនុគមន៍",
+   "titleEn": "Continuity",
+   "bookPage": 28,
+   "pdfStart": 33,
+   "summaryKm": "អនុគមន៍ជាប់ត្រង់ $a$ ពេលក្រាបរបស់វាមិនដាច់ត្រង់ចំណុចនោះ។",
+   "contentKm": "## ភាពជាប់ (Continuity)\n\nអនុគមន៍ $f$ ជាប់ត្រង់ $a$ លុះត្រាតែ\n$$\\lim_{x\\to a}f(x)=f(a)$$\n\nមានន័យថា ៖ (១) $f(a)$ មាន (២) លីមីតមាន (៣) ពីរនេះស្មើគ្នា។\n\n### ចំណាំ\n- ពហុធាជាប់គ្រប់ $x\\in\\mathbb{R}$។\n- អនុគមន៍សនិទានជាប់គ្រប់ចំណុចក្នុងដែនកំណត់របស់វា។\n\n### ទ្រឹស្តីបទតម្លៃកម្រិតកណ្ដាល\nបើ $f$ ជាប់លើ $[a,b]$ ហើយ $f(a)\\cdot f(b)<0$ នោះសមីការ $f(x)=0$ មានឫសយ៉ាងតិចមួយក្នុង $(a,b)$។"
+  },
+  {
+   "id": "m12-2-1",
+   "courseId": "math12",
+   "chapter": "ជំពូកទី២ ដេរីវេនៃអនុគមន៍",
+   "order": 3,
+   "titleKm": "ដេរីវេនៃអនុគមន៍",
+   "titleEn": "Derivative",
+   "bookPage": 44,
+   "pdfStart": 49,
+   "summaryKm": "ដេរីវេវាស់អត្រាប្រែប្រួលភ្លាមៗនៃអនុគមន៍ ហើយស្មើនឹងមេគុណប្រាប់ទិសនៃបន្ទាត់ប៉ះ។",
+   "contentKm": "## ដេរីវេ (Derivative)\n\n$$f'(a)=\\lim_{h\\to 0}\\frac{f(a+h)-f(a)}{h}$$\n\n### រូបមន្តសំខាន់\n- $(c)'=0$ និង $(x^n)'=nx^{n-1}$\n- $(u+v)'=u'+v'$\n- $(uv)'=u'v+uv'$\n- $\\left(\\dfrac{u}{v}\\right)'=\\dfrac{u'v-uv'}{v^2}$\n- $(f(g(x)))'=f'(g(x))\\cdot g'(x)$\n\n### ឧទាហរណ៍\nបើ $f(x)=x^3-2x$ នោះ $f'(x)=3x^2-2$ ហើយ $f'(1)=1$។"
+  },
+  {
+   "id": "m12-2-2",
+   "courseId": "math12",
+   "chapter": "ជំពូកទី២ ដេរីវេនៃអនុគមន៍",
+   "order": 4,
+   "titleKm": "អនុវត្តន៍នៃដេរីវេ",
+   "titleEn": "Applications of Derivatives",
+   "bookPage": 56,
+   "pdfStart": 61,
+   "summaryKm": "ប្រើដេរីវេរកបន្ទាត់ប៉ះ ទិសដៅអថេរភាព និងតម្លៃអតិបរមា អប្បបរមា។",
+   "contentKm": "## អនុវត្តន៍នៃដេរីវេ\n\n### សមីការបន្ទាត់ប៉ះ\nត្រង់ចំណុចអាប់ស៊ីស $a$ ៖\n$$y-f(a)=f'(a)(x-a)$$\n\n### អថេរភាព\n- $f'(x)>0$ លើចន្លោះ → $f$ កើន\n- $f'(x)<0$ លើចន្លោះ → $f$ ថយ\n\n### អតិបរមា និងអប្បបរមា\nចំណុចបរមាមានត្រង់ $f'(x)=0$ ហើយ $f'$ ប្តូរសញ្ញា។\n\nឧទាហរណ៍ $f(x)=x^2-4x$ ៖ $f'(x)=2x-4=0$ ឱ្យ $x=2$ ហើយ $f(2)=-4$ ជាអប្បបរមា។"
+  },
+  {
+   "id": "m12-3-1",
+   "courseId": "math12",
+   "chapter": "ជំពូកទី៣ សិក្សាអថេរភាព និងសង់ក្រាប",
+   "order": 5,
+   "titleKm": "អនុគមន៍សនិទាន",
+   "titleEn": "Rational Functions",
+   "bookPage": 64,
+   "pdfStart": 69,
+   "summaryKm": "សិក្សាអនុគមន៍ដែលជាផលធៀបនៃពហុធាពីរ រួចសង់ក្រាប។",
+   "contentKm": "## អនុគមន៍សនិទាន\n\n$$f(x)=\\frac{P(x)}{Q(x)},\\qquad Q(x)\\neq 0$$\n\n### ជំហានសិក្សា\n1. រកដែនកំណត់ (ដក $x$ ដែល $Q(x)=0$)\n2. រកលីមីតត្រង់ព្រំដែន និងនៅអនន្ត\n3. រកអាស៊ីមតូត\n4. គណនា $f'(x)$ រួចធ្វើតារាងអថេរភាព\n5. សង់ក្រាប\n\n### អាស៊ីមតូត\n- បញ្ឈរ៖ $x=a$ ពេល $\\lim_{x\\to a}f(x)=\\pm\\infty$\n- ដេក៖ $y=L$ ពេល $\\lim_{x\\to\\infty}f(x)=L$\n\nឧទាហរណ៍ $f(x)=\\dfrac{1}{x-1}$ មានអាស៊ីមតូតបញ្ឈរ $x=1$ និងអាស៊ីមតូតដេក $y=0$។"
+  },
+  {
+   "id": "m12-3-2",
+   "courseId": "math12",
+   "chapter": "ជំពូកទី៣ សិក្សាអថេរភាព និងសង់ក្រាប",
+   "order": 6,
+   "titleKm": "អនុគមន៍អិចស្ប៉ូណង់ស្យែល",
+   "titleEn": "Exponential Functions",
+   "bookPage": 86,
+   "pdfStart": 91,
+   "summaryKm": "អនុគមន៍ $e^x$ មានដេរីវេស្មើខ្លួនវា ហើយប្រើក្នុងកំណើនលឿន។",
+   "contentKm": "## អនុគមន៍អិចស្ប៉ូណង់ស្យែល\n\n$$(e^x)'=e^x,\\qquad (e^{u})'=u'e^{u}$$\n\n### ច្បាប់\n- $e^{a+b}=e^a\\cdot e^b$\n- $e^{a-b}=\\dfrac{e^a}{e^b}$\n- $(e^a)^n=e^{na}$\n- $e^x>0$ គ្រប់ $x$\n\n### លីមីត\n$\\lim_{x\\to+\\infty}e^x=+\\infty$ និង $\\lim_{x\\to-\\infty}e^x=0$ (អាស៊ីមតូតដេក $y=0$)។\n\nឧទាហរណ៍ $f(x)=xe^x$ ៖ $f'(x)=e^x+xe^x=(1+x)e^x$។"
+  },
+  {
+   "id": "m12-3-3",
+   "courseId": "math12",
+   "chapter": "ជំពូកទី៣ សិក្សាអថេរភាព និងសង់ក្រាប",
+   "order": 7,
+   "titleKm": "អនុគមន៍លោការីត",
+   "titleEn": "Logarithmic Functions",
+   "bookPage": 94,
+   "pdfStart": 99,
+   "summaryKm": "លោការីតនេពែរ $\\ln x$ ជាអនុគមន៍ច្រាសនៃ $e^x$។",
+   "contentKm": "## អនុគមន៍លោការីត\n\n$\\ln x$ មានន័យពេល $x>0$ ហើយ $y=\\ln x \\iff x=e^{y}$។\n\n### ច្បាប់\n- $\\ln(ab)=\\ln a+\\ln b$\n- $\\ln\\dfrac{a}{b}=\\ln a-\\ln b$\n- $\\ln a^n=n\\ln a$\n- $\\ln 1=0$ និង $\\ln e=1$\n\n### ដេរីវេ\n$$(\\ln x)'=\\frac{1}{x},\\qquad (\\ln u)'=\\frac{u'}{u}$$\n\nឧទាហរណ៍ ដោះស្រាយ $e^{2x}=5$ ៖ $2x=\\ln 5$ ដូច្នេះ $x=\\dfrac{\\ln 5}{2}$។"
+  },
+  {
+   "id": "m12-4-1",
+   "courseId": "math12",
+   "chapter": "ជំពូកទី៤ អាំងតេក្រាល",
+   "order": 8,
+   "titleKm": "ព្រីមីទីវ និងអាំងតេក្រាលមិនកំណត់",
+   "titleEn": "Antiderivatives and Indefinite Integrals",
+   "bookPage": 110,
+   "pdfStart": 115,
+   "summaryKm": "ព្រីមីទីវជាប្រតិបត្តិការច្រាសនៃដេរីវេ។",
+   "contentKm": "## ព្រីមីទីវ និងអាំងតេក្រាលមិនកំណត់\n\n$F$ ជាព្រីមីទីវនៃ $f$ ពេល $F'(x)=f(x)$។ យើងសរសេរ $\\int f(x)\\,dx=F(x)+C$។\n\n### រូបមន្ត\n- $\\int x^n\\,dx=\\dfrac{x^{n+1}}{n+1}+C$ ($n\\neq -1$)\n- $\\int \\dfrac{1}{x}\\,dx=\\ln|x|+C$\n- $\\int e^x\\,dx=e^x+C$\n- $\\int (af+bg)\\,dx=a\\int f\\,dx+b\\int g\\,dx$\n\nឧទាហរណ៍ $\\int (3x^2+2)\\,dx=x^3+2x+C$។"
+  },
+  {
+   "id": "m12-4-2",
+   "courseId": "math12",
+   "chapter": "ជំពូកទី៤ អាំងតេក្រាល",
+   "order": 9,
+   "titleKm": "អាំងតេក្រាលកំណត់",
+   "titleEn": "Definite Integrals",
+   "bookPage": 132,
+   "pdfStart": 137,
+   "summaryKm": "អាំងតេក្រាលកំណត់ផ្តល់ក្រឡាផ្ទៃក្រោមខ្សែកោង។",
+   "contentKm": "## អាំងតេក្រាលកំណត់\n\nបើ $F$ ជាព្រីមីទីវនៃ $f$ នោះ\n$$\\int_a^b f(x)\\,dx=F(b)-F(a)$$\n\n### ក្រឡាផ្ទៃ\nបើ $f\\ge 0$ លើ $[a,b]$ ក្រឡាផ្ទៃរវាងក្រាប និងអ័ក្ស $x$ ស្មើ $\\int_a^b f(x)\\,dx$។\n\n### លក្ខណៈ\n- $\\int_a^a f=0$ និង $\\int_a^b f=-\\int_b^a f$\n- $\\int_a^b f=\\int_a^c f+\\int_c^b f$\n\nឧទាហរណ៍ $\\int_0^2 x^2\\,dx=\\left[\\dfrac{x^3}{3}\\right]_0^2=\\dfrac{8}{3}$។"
+  },
+  {
+   "id": "m12-5-1",
+   "courseId": "math12",
+   "chapter": "ជំពូកទី៥ ស្ថិតិពីរអថេរ",
+   "order": 10,
+   "titleKm": "ស្ថិតិមានពីរអថេរ",
+   "titleEn": "Bivariate Statistics",
+   "bookPage": 146,
+   "pdfStart": 151,
+   "summaryKm": "សិក្សាទំនាក់ទំនងរវាងអថេរពីរ ដោយប្រើតារាង និងដ្យាក្រាមបែកខ្ចាត់ខ្ចាយ។",
+   "contentKm": "## ស្ថិតិមានពីរអថេរ\n\nទិន្នន័យជាគូ $(x_i,y_i)$ ចំនួន $n$ គូ។\n\n### មធ្យម\n$$\\bar{x}=\\frac{1}{n}\\sum x_i,\\qquad \\bar{y}=\\frac{1}{n}\\sum y_i$$\n\n### វ៉ារ្យង់ និងកូវ៉ារ្យង់\n$$V(x)=\\frac{1}{n}\\sum x_i^2-\\bar{x}^2,\\qquad \\operatorname{cov}(x,y)=\\frac{1}{n}\\sum x_iy_i-\\bar{x}\\,\\bar{y}$$\n\n### មេគុណទំនាក់ទំនង\n$$r=\\frac{\\operatorname{cov}(x,y)}{\\sigma_x\\sigma_y},\\qquad -1\\le r\\le 1$$\n\n$r$ ជិត $\\pm 1$ មានន័យថា ទំនាក់ទំនងលីនេអ៊ែរខ្លាំង។"
+  },
+  {
+   "id": "m12-5-2",
+   "courseId": "math12",
+   "chapter": "ជំពូកទី៥ ស្ថិតិពីរអថេរ",
+   "order": 11,
+   "titleKm": "សមីការបន្ទាត់តម្រែតម្រង់លីនេអ៊ែរ",
+   "titleEn": "Linear Regression Line",
+   "bookPage": 158,
+   "pdfStart": 163,
+   "summaryKm": "បន្ទាត់តម្រែតម្រង់ជាបន្ទាត់ដែលសមនឹងចំណុចទិន្នន័យល្អបំផុត។",
+   "contentKm": "## បន្ទាត់តម្រែតម្រង់ (Regression Line)\n\nសមីការនៃ $y$ តាម $x$ ៖ $y=ax+b$ ដែល\n$$a=\\frac{\\operatorname{cov}(x,y)}{V(x)},\\qquad b=\\bar{y}-a\\bar{x}$$\n\nបន្ទាត់នេះកាត់តាមចំណុចមធ្យម $(\\bar{x},\\bar{y})$ ជានិច្ច។\n\n### ការប្រើប្រាស់\nជំនួសតម្លៃ $x$ ក្នុងសមីការ ដើម្បីព្យាករណ៍តម្លៃ $y$ (ត្រូវប្រយ័ត្នពេល $x$ នៅឆ្ងាយពីទិន្នន័យ)។"
+  },
+  {
+   "id": "m12-6-1",
+   "courseId": "math12",
+   "chapter": "ជំពូកទី៦ កោនិក",
+   "order": 12,
+   "titleKm": "ប៉ារ៉ាបូល",
+   "titleEn": "Parabola",
+   "bookPage": 178,
+   "pdfStart": 183,
+   "summaryKm": "ប៉ារ៉ាបូលជាសំណុំចំណុចស្មើចម្ងាយពីកំណុំមួយ និងបន្ទាត់ចង្អុលមួយ។",
+   "contentKm": "## ប៉ារ៉ាបូល (Parabola)\n\nសមីការស្តង់ដារ $y^2=4px$ ៖\n- កំពូល $O(0,0)$\n- កំណុំ $F(p,0)$\n- បន្ទាត់ចង្អុល $x=-p$\n\nចំពោះ $x^2=4py$ ៖ កំណុំ $F(0,p)$ ហើយបន្ទាត់ចង្អុល $y=-p$។\n\nឧទាហរណ៍ $y^2=8x$ មាន $4p=8$ ដូច្នេះ $p=2$ កំណុំ $F(2,0)$ បន្ទាត់ចង្អុល $x=-2$។"
+  },
+  {
+   "id": "m12-6-2",
+   "courseId": "math12",
+   "chapter": "ជំពូកទី៦ កោនិក",
+   "order": 13,
+   "titleKm": "អេលីប",
+   "titleEn": "Ellipse",
+   "bookPage": 192,
+   "pdfStart": 197,
+   "summaryKm": "អេលីបជាសំណុំចំណុចដែលផលបូកចម្ងាយទៅកំណុំពីរថេរ។",
+   "contentKm": "## អេលីប (Ellipse)\n\nសមីការស្តង់ដារ ($a>b>0$)៖\n$$\\frac{x^2}{a^2}+\\frac{y^2}{b^2}=1$$\n\n- ទំនាក់ទំនង $c^2=a^2-b^2$\n- កំណុំ $F(\\pm c,0)$\n- កំពូល $(\\pm a,0)$ និង $(0,\\pm b)$\n- ឌីសង់ទ្រីស៊ីតេ $e=\\dfrac{c}{a}$ ដែល $0<e<1$\n\nឧទាហរណ៍ $\\dfrac{x^2}{25}+\\dfrac{y^2}{9}=1$ មាន $c^2=16$ ដូច្នេះកំណុំ $(\\pm 4,0)$។"
+  },
+  {
+   "id": "m12-6-3",
+   "courseId": "math12",
+   "chapter": "ជំពូកទី៦ កោនិក",
+   "order": 14,
+   "titleKm": "អ៊ីពែបូល",
+   "titleEn": "Hyperbola",
+   "bookPage": 204,
+   "pdfStart": 209,
+   "summaryKm": "អ៊ីពែបូលជាសំណុំចំណុចដែលផលដកចម្ងាយទៅកំណុំពីរថេរ។",
+   "contentKm": "## អ៊ីពែបូល (Hyperbola)\n\nសមីការស្តង់ដារ ៖\n$$\\frac{x^2}{a^2}-\\frac{y^2}{b^2}=1$$\n\n- ទំនាក់ទំនង $c^2=a^2+b^2$\n- កំណុំ $F(\\pm c,0)$ កំពូល $(\\pm a,0)$\n- អាស៊ីមតូត $y=\\pm\\dfrac{b}{a}x$\n- ឌីសង់ទ្រីស៊ីតេ $e=\\dfrac{c}{a}>1$\n\nឧទាហរណ៍ $\\dfrac{x^2}{9}-\\dfrac{y^2}{16}=1$ មាន $c^2=25$ ដូច្នេះកំណុំ $(\\pm5,0)$ អាស៊ីមតូត $y=\\pm\\dfrac43x$។"
+  }
+ ]
+}

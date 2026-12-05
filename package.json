@@ -8,6 +8,7 @@
     "start": "next start"
   },
   "dependencies": {
+    "@anthropic-ai/sdk": "^1.17.0",
     "katex": "^0.19.1",
     "lucide-react": "^1.87.0",
     "mongodb": "^7.10.0",

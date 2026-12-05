@@ -12,6 +12,16 @@
   --font-sans: "Google Sans", var(--font-kantumruy), "Kantumruy Pro", system-ui, sans-serif;
   --shadow-soft: 0 2px 12px -2px rgb(15 23 42 / 0.08);
   --animate-pop: pop 300ms ease-out both;
+  --animate-fall: fall 1200ms ease-in both;
+  --animate-shake: shake 300ms ease-out;
+  @keyframes fall {
+    from { opacity: 1; transform: translateY(-20px) rotate(0); }
+    to { opacity: 0; transform: translateY(220px) rotate(360deg); }
+  }
+  @keyframes shake {
+    25% { transform: translateX(-4px); }
+    75% { transform: translateX(4px); }
+  }
   @keyframes pop {
     from { opacity: 0; transform: translateY(8px) scale(0.98); }
     to { opacity: 1; transform: none; }
@@ -38,7 +48,13 @@
 html { scroll-behavior: smooth; }
 
 body {
-  background: var(--color-background);
+  /* Soft green glow from the brand tokens, so white cards stand out from the page. */
+  background-color: var(--color-background);
+  background-image:
+    radial-gradient(60rem 34rem at 88% -8%, color-mix(in srgb, var(--color-primary) 16%, transparent), transparent 65%),
+    radial-gradient(46rem 30rem at -8% 108%, color-mix(in srgb, var(--color-secondary) 13%, transparent), transparent 65%),
+    linear-gradient(180deg, color-mix(in srgb, var(--color-primary) 4%, var(--color-background)), var(--color-background) 40%);
+  background-attachment: fixed;
   color: var(--color-ink);
   font-size: 16px;
   line-height: 1.7;

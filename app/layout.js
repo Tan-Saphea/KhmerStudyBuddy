@@ -15,7 +15,7 @@ export const metadata = {
 
 export default function RootLayout({ children }) {
   return (
-    <html lang="km" className={kantumruy.variable}>
+    <html lang="km" data-scroll-behavior="smooth" className={kantumruy.variable}>
       <body className="font-sans antialiased">{children}</body>
     </html>
   );

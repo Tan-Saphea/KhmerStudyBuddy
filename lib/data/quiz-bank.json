@@ -1,0 +1,856 @@
+{
+ "lessons": [
+  {
+   "id": "math-01",
+   "courseId": "math12",
+   "chapter": "ជំពូកទី១ ចំនួនកុំផ្លិច",
+   "order": 1,
+   "titleKm": "ចំនួនកុំផ្លិច",
+   "titleEn": "Complex Numbers",
+   "summaryKm": "ចំនួនកុំផ្លិចមានទម្រង់ $z=a+bi$ ដែល $i^2=-1$។ យើងអាចបូក ដក គុណ និងរកម៉ូឌុលនៃចំនួនកុំផ្លិចបាន។",
+   "contentKm": "## ចំនួនកុំផ្លិច (Complex Numbers)\n\nយើងកំណត់ **ឯកតានិមិត្ត** $i$ ដែល $i^2=-1$។ ចំនួនកុំផ្លិចមានទម្រង់\n\n$$z=a+bi,\\quad a,b\\in\\mathbb{R}$$\n\nដែល $a$ ជា **ផ្នែកពិត** និង $b$ ជា **ផ្នែកនិមិត្ត**។\n\n### ប្រមាណវិធី\n- បូក៖ $(a+bi)+(c+di)=(a+c)+(b+d)i$\n- គុណ៖ $(a+bi)(c+di)=(ac-bd)+(ad+bc)i$\n- ចំនួនឆ្លាស់ (Conjugate)៖ $\\overline{z}=a-bi$\n- ម៉ូឌុល (Modulus)៖ $|z|=\\sqrt{a^2+b^2}$\n\nចំណាំ៖ $z\\cdot\\overline{z}=a^2+b^2$ ជាចំនួនពិតវិជ្ជមានជានិច្ច។"
+  },
+  {
+   "id": "math-02",
+   "courseId": "math12",
+   "chapter": "ជំពូកទី២ លីមីត",
+   "order": 2,
+   "titleKm": "លីមីត និងភាពជាប់",
+   "titleEn": "Limits and Continuity",
+   "summaryKm": "លីមីតប្រាប់ថា $f(x)$ ខិតទៅរកតម្លៃអ្វី នៅពេល $x$ ខិតទៅរក $a$។ អនុគមន៍ជាប់ត្រង់ $a$ ពេល $\\lim_{x\\to a}f(x)=f(a)$។",
+   "contentKm": "## លីមីត (Limit)\n\n$\\lim_{x\\to a}f(x)=L$ មានន័យថា $f(x)$ ខិតជិត $L$ តាមចិត្ត ពេល $x$ ខិតជិត $a$។\n\n### លីមីតសំខាន់ៗ\n- $\\lim_{x\\to a}(x^2+1)=a^2+1$ (ជំនួសដោយផ្ទាល់)\n- $\\lim_{x\\to 0}\\dfrac{\\sin x}{x}=1$\n- $\\lim_{x\\to\\infty}\\dfrac{1}{x}=0$\n\n### ភាពមិនកំណត់ $\\frac{0}{0}$\nត្រូវដាក់ជាកត្តា ឬសម្រួលសិន៖\n$$\\lim_{x\\to 3}\\frac{x^2-9}{x-3}=\\lim_{x\\to 3}(x+3)=6$$\n\n### ភាពជាប់ (Continuity)\n$f$ ជាប់ត្រង់ $a$ លុះត្រាតែ ១) $f(a)$ មាន ២) $\\lim_{x\\to a}f(x)$ មាន ៣) ពីរនេះស្មើគ្នា។"
+  },
+  {
+   "id": "math-03",
+   "courseId": "math12",
+   "chapter": "ជំពូកទី៣ ដេរីវេ",
+   "order": 3,
+   "titleKm": "ដេរីវេ",
+   "titleEn": "Derivatives",
+   "summaryKm": "ដេរីវេ $f'(x)$ ជាអត្រាបម្រែបម្រួលភ្លាមៗ និងជាមេគុណប្រាប់ទិសនៃបន្ទាត់ប៉ះក្រាប។",
+   "contentKm": "## ដេរីវេ (Derivative)\n\n$$f'(x)=\\lim_{h\\to0}\\frac{f(x+h)-f(x)}{h}$$\n\n### រូបមន្តដេរីវេ\n| $f(x)$ | $f'(x)$ |\n|---|---|\n| $x^n$ | $nx^{n-1}$ |\n| $\\sin x$ | $\\cos x$ |\n| $\\cos x$ | $-\\sin x$ |\n| $e^x$ | $e^x$ |\n| $\\ln x$ | $\\dfrac1x$ |\n\n### ក្បួន\n- ផលបូក៖ $(u+v)'=u'+v'$\n- ផលគុណ៖ $(uv)'=u'v+uv'$\n- ផលចែក៖ $\\left(\\dfrac uv\\right)'=\\dfrac{u'v-uv'}{v^2}$\n\nចំណាំ៖ សមីការបន្ទាត់ប៉ះត្រង់ $x=a$ គឺ $y=f(a)+f'(a)(x-a)$។"
+  },
+  {
+   "id": "math-04",
+   "courseId": "math12",
+   "chapter": "ជំពូកទី៤ អាំងតេក្រាល",
+   "order": 4,
+   "titleKm": "អាំងតេក្រាល",
+   "titleEn": "Integrals",
+   "summaryKm": "អាំងតេក្រាលជាប្រមាណវិធីច្រាសនៃដេរីវេ ហើយអាំងតេក្រាលកំណត់ផ្តល់ក្រឡាផ្ទៃក្រោមក្រាប។",
+   "contentKm": "## អាំងតេក្រាល (Integral)\n\nព្រីមីទីវ៖ $F'(x)=f(x)$ ⇒ $\\int f(x)\\,dx=F(x)+C$\n\n### រូបមន្ត\n- $\\int x^n\\,dx=\\dfrac{x^{n+1}}{n+1}+C$ ($n\\neq-1$)\n- $\\int \\cos x\\,dx=\\sin x+C$\n- $\\int e^x\\,dx=e^x+C$\n\n### អាំងតេក្រាលកំណត់\n$$\\int_a^b f(x)\\,dx=F(b)-F(a)$$\n\nក្រឡាផ្ទៃរវាងក្រាប $y=f(x)\\ge0$ និងអ័ក្ស $x$ ពី $a$ ដល់ $b$ ស្មើ $\\int_a^b f(x)\\,dx$។"
+  },
+  {
+   "id": "math-05",
+   "courseId": "math12",
+   "chapter": "ជំពូកទី៥ ប្រូបាប",
+   "order": 5,
+   "titleKm": "ប្រូបាប",
+   "titleEn": "Probability",
+   "summaryKm": "ប្រូបាបនៃព្រឹត្តិការណ៍ $A$ គឺ $P(A)=\\dfrac{\\text{ករណីអំណោយ}}{\\text{ករណីអាច}}$ ហើយ $0\\le P(A)\\le1$។",
+   "contentKm": "## ប្រូបាប (Probability)\n\n$$P(A)=\\frac{\\text{ចំនួនករណីអំណោយផល}}{\\text{ចំនួនករណីអាចទាំងអស់}}$$\n\n### លក្ខណៈ\n- $0\\le P(A)\\le1$\n- $P(\\overline{A})=1-P(A)$\n- ព្រឹត្តិការណ៍ឯករាជ្យ៖ $P(A\\cap B)=P(A)\\cdot P(B)$\n\n### បន្សំ (Combination)\n$$C(n,k)=\\binom nk=\\frac{n!}{k!\\,(n-k)!}$$"
+  },
+  {
+   "id": "ai-01",
+   "courseId": "ai-engineer",
+   "chapter": "ជំពូកទី១ មូលដ្ឋាន AI",
+   "order": 1,
+   "titleKm": "តើ AI ជាអ្វី",
+   "titleEn": "What is AI",
+   "summaryKm": "AI (Artificial Intelligence) គឺប្រព័ន្ធកុំព្យូទ័រដែលធ្វើកិច្ចការត្រូវការបញ្ញា។ Machine Learning ជាផ្នែកមួយនៃ AI ដែលរៀនពីទិន្នន័យ។",
+   "contentKm": "## តើ AI ជាអ្វី (What is AI)\n\n**AI** ជាបច្ចេកវិទ្យាធ្វើឱ្យកុំព្យូទ័រអាចធ្វើកិច្ចការដែលជាទូទៅត្រូវការបញ្ញាមនុស្ស ដូចជាការស្គាល់រូបភាព និងការយល់ភាសា។\n\n### ទំនាក់ទំនង\nAI ⊃ Machine Learning ⊃ Deep Learning\n\n### ប្រភេទនៃការរៀន\n- **Supervised Learning**៖ រៀនពីទិន្នន័យមាន label (ឧ. ចាត់ថ្នាក់អ៊ីមែល spam)\n- **Unsupervised Learning**៖ រកលំនាំក្នុងទិន្នន័យគ្មាន label\n- **Reinforcement Learning**៖ រៀនតាមរង្វាន់ និងទណ្ឌកម្ម\n\n### Training និង Inference\n- **Training**៖ ដំណាក់កាលបង្រៀនម៉ូដែល\n- **Inference**៖ ដំណាក់កាលប្រើម៉ូដែលទស្សន៍ទាយ\n\nប្រយ័ត្ន **Overfitting**៖ ម៉ូដែលចាំទិន្នន័យបង្រៀនល្អពេក តែទស្សន៍ទាយទិន្នន័យថ្មីមិនល្អ។"
+  },
+  {
+   "id": "ai-02",
+   "courseId": "ai-engineer",
+   "chapter": "ជំពូកទី២ Large Language Models",
+   "order": 2,
+   "titleKm": "Large Language Models",
+   "titleEn": "Large Language Models",
+   "summaryKm": "LLM ជាម៉ូដែលភាសាធំដែលទស្សន៍ទាយ token បន្ទាប់ ដោយប្រើស្ថាបត្យកម្ម Transformer និង attention។",
+   "contentKm": "## Large Language Models (LLM)\n\nLLM ត្រូវបានបង្រៀនឱ្យ **ទស្សន៍ទាយ token បន្ទាប់** ក្នុងអត្ថបទ។ **Token** ជាបំណែកអត្ថបទ (ពាក្យ ឬផ្នែកនៃពាក្យ)។\n\n### Transformer\nប្រើយន្តការ **Attention** ដើម្បីឱ្យម៉ូដែលផ្តោតលើពាក្យដែលពាក់ព័ន្ធក្នុងប្រយោគ។\n\n### ប៉ារ៉ាម៉ែត្រពេលបង្កើតចម្លើយ\n- **Temperature**៖ ខ្ពស់ ⇒ ចម្លើយច្នៃប្រឌិត/ចៃដន្យជាង, ទាប ⇒ ស្ថិរភាពជាង\n- **Context window**៖ ចំនួន token អតិបរមាដែលម៉ូដែលមើលបានក្នុងពេលតែមួយ\n\n### Hallucination\nម៉ូដែលអាចបង្កើតព័ត៌មានស្តាប់ទៅដូចពិត តែមិនពិត។ ត្រូវផ្ទៀងផ្ទាត់ជានិច្ច។"
+  },
+  {
+   "id": "ai-03",
+   "courseId": "ai-engineer",
+   "chapter": "ជំពូកទី៣ Prompt Engineering",
+   "order": 3,
+   "titleKm": "Prompt Engineering",
+   "titleEn": "Prompt Engineering",
+   "summaryKm": "Prompt Engineering គឺសិល្បៈសរសេរសេចក្តីណែនាំឱ្យ AI ច្បាស់លាស់ ដើម្បីទទួលបានលទ្ធផលល្អ។",
+   "contentKm": "## Prompt Engineering\n\n### បច្ចេកទេសសំខាន់ៗ\n1. **ណែនាំឱ្យច្បាស់**៖ ប្រាប់តួនាទី ភារកិច្ច និងបរិបទ\n2. **Few-shot**៖ ដាក់ឧទាហរណ៍ ២–៣ ក្នុង prompt\n3. **Chain-of-Thought**៖ សុំឱ្យគិតជាជំហានៗមុនឆ្លើយ\n4. **កំណត់ទម្រង់លទ្ធផល**៖ ឧ. \"ឆ្លើយជា JSON\"\n5. **System prompt**៖ សេចក្តីណែនាំកម្រិតប្រព័ន្ធកំណត់អត្តចរិត និងច្បាប់\n\n### ឧទាហរណ៍ prompt ល្អ\n> អ្នកជាគ្រូគណិតវិទ្យា។ ពន្យល់ដេរីវេជាភាសាខ្មែរ ជា ៣ ជំហាន ហើយបញ្ចប់ដោយសំណួរតេស្តមួយ។"
+  },
+  {
+   "id": "ai-04",
+   "courseId": "ai-engineer",
+   "chapter": "ជំពូកទី៤ RAG",
+   "order": 4,
+   "titleKm": "RAG",
+   "titleEn": "Retrieval-Augmented Generation",
+   "summaryKm": "RAG ស្រាវជ្រាវឯកសារពាក់ព័ន្ធមកដាក់ក្នុង prompt មុនឱ្យ LLM ឆ្លើយ ដើម្បីកាត់បន្ថយ hallucination។",
+   "contentKm": "## RAG (Retrieval-Augmented Generation)\n\n### ដំណើរការ\n1. **Chunking**៖ កាត់ឯកសារជាបំណែកតូចៗ\n2. **Embedding**៖ បំលែងអត្ថបទជាវ៉ិចទ័រលេខតំណាងអត្ថន័យ\n3. **Vector Database**៖ ផ្ទុកវ៉ិចទ័រ ហើយស្វែងរកតាមភាពស្រដៀងគ្នា (similarity search)\n4. **Retrieve**៖ ទាញបំណែកដែលជិតនឹងសំណួរបំផុត\n5. **Generate**៖ ដាក់បំណែកទាំងនោះក្នុង prompt ឱ្យ LLM ឆ្លើយ\n\n### អត្ថប្រយោជន៍\n- ឆ្លើយតាមទិន្នន័យថ្មី ឬឯកជន ដោយមិនចាំបាច់ train ម៉ូដែលឡើងវិញ\n- កាត់បន្ថយ Hallucination ព្រោះមានប្រភពយោង"
+  },
+  {
+   "id": "ai-05",
+   "courseId": "ai-engineer",
+   "chapter": "ជំពូកទី៥ ការវាយតម្លៃ AI",
+   "order": 5,
+   "titleKm": "ការវាយតម្លៃ AI",
+   "titleEn": "AI Evaluation",
+   "summaryKm": "ត្រូវវាស់ម៉ូដែលជាមួយ test set ដាច់ដោយឡែក ដោយប្រើ metric ដូចជា accuracy, precision, recall ឬ LLM-as-a-judge។",
+   "contentKm": "## ការវាយតម្លៃ AI (Evaluation)\n\n### Metric សម្រាប់ចាត់ថ្នាក់\n- **Accuracy** = ចំនួនទស្សន៍ទាយត្រូវ ÷ ចំនួនសរុប\n- **Precision** = ក្នុងចំណោមអ្វីដែលទស្សន៍ទាយថា \"វិជ្ជមាន\" មានប៉ុន្មានពិតជាវិជ្ជមាន\n- **Recall** = ក្នុងចំណោមវិជ្ជមានពិត រកឃើញបានប៉ុន្មាន\n\n### គោលការណ៍\n- ប្រើ **test set** ដែលមិនធ្លាប់ប្រើក្នុងការ train\n- **Benchmark** ជាសំណុំតេស្តស្តង់ដារសម្រាប់ប្រៀបធៀបម៉ូដែល\n- **LLM-as-a-judge**៖ ប្រើ LLM មួយទៀតដើម្បីវាយតម្លៃចម្លើយបើគ្មានចម្លើយតែមួយ\n- វាយតម្លៃលើករណីប្រើប្រាស់ពិតរបស់អ្នកផងដែរ មិនមែនតែ benchmark ទូទៅ"
+  }
+ ],
+ "questions": [
+  {
+   "id": "math-01-q1",
+   "courseId": "math12",
+   "lessonId": "math-01",
+   "questionKm": "តម្លៃនៃ $i^2$ ស្មើប៉ុន្មាន?",
+   "choices": [
+    "$1$",
+    "$-1$",
+    "$i$",
+    "$-i$"
+   ],
+   "answerIndex": 1,
+   "explanationKm": "តាមនិយមន័យ ឯកតានិមិត្ត $i$ ផ្ទៀងផ្ទាត់ $i^2=-1$។",
+   "difficulty": "easy"
+  },
+  {
+   "id": "math-01-q2",
+   "courseId": "math12",
+   "lessonId": "math-01",
+   "questionKm": "គណនា $(2+3i)+(4-i)$",
+   "choices": [
+    "$6+2i$",
+    "$6+4i$",
+    "$2+2i$",
+    "$6-2i$"
+   ],
+   "answerIndex": 0,
+   "explanationKm": "បូកផ្នែកពិត៖ $2+4=6$។ បូកផ្នែកនិមិត្ត៖ $3i-i=2i$។ ដូច្នេះ $6+2i$។",
+   "difficulty": "easy"
+  },
+  {
+   "id": "math-01-q3",
+   "courseId": "math12",
+   "lessonId": "math-01",
+   "questionKm": "ចំនួនឆ្លាស់ (conjugate) នៃ $3-4i$ គឺ?",
+   "choices": [
+    "$-3+4i$",
+    "$3+4i$",
+    "$-3-4i$",
+    "$4-3i$"
+   ],
+   "answerIndex": 1,
+   "explanationKm": "ចំនួនឆ្លាស់ប្តូរសញ្ញាផ្នែកនិមិត្តតែប៉ុណ្ណោះ៖ $\\overline{3-4i}=3+4i$។",
+   "difficulty": "easy"
+  },
+  {
+   "id": "math-01-q4",
+   "courseId": "math12",
+   "lessonId": "math-01",
+   "questionKm": "ម៉ូឌុល $|3+4i|$ ស្មើប៉ុន្មាន?",
+   "choices": [
+    "$7$",
+    "$5$",
+    "$25$",
+    "$1$"
+   ],
+   "answerIndex": 1,
+   "explanationKm": "$|z|=\\sqrt{3^2+4^2}=\\sqrt{25}=5$។",
+   "difficulty": "medium"
+  },
+  {
+   "id": "math-01-q5",
+   "courseId": "math12",
+   "lessonId": "math-01",
+   "questionKm": "គណនា $(1+i)(1-i)$",
+   "choices": [
+    "$0$",
+    "$1$",
+    "$2$",
+    "$2i$"
+   ],
+   "answerIndex": 2,
+   "explanationKm": "$(1+i)(1-i)=1-i^2=1-(-1)=2$។",
+   "difficulty": "medium"
+  },
+  {
+   "id": "math-02-q1",
+   "courseId": "math12",
+   "lessonId": "math-02",
+   "questionKm": "$\\lim_{x\\to2}(x^2+1)$ ស្មើប៉ុន្មាន?",
+   "choices": [
+    "$3$",
+    "$4$",
+    "$5$",
+    "$6$"
+   ],
+   "answerIndex": 2,
+   "explanationKm": "អនុគមន៍ពហុធាជាប់ ដូច្នេះជំនួស $x=2$៖ $4+1=5$។",
+   "difficulty": "easy"
+  },
+  {
+   "id": "math-02-q2",
+   "courseId": "math12",
+   "lessonId": "math-02",
+   "questionKm": "$\\lim_{x\\to3}\\dfrac{x^2-9}{x-3}$ ស្មើប៉ុន្មាន?",
+   "choices": [
+    "$0$",
+    "$3$",
+    "$6$",
+    "មិនមាន"
+   ],
+   "answerIndex": 2,
+   "explanationKm": "ដាក់កត្តា $x^2-9=(x-3)(x+3)$ សម្រួល $(x-3)$ នៅសល់ $x+3\\to6$។",
+   "difficulty": "medium"
+  },
+  {
+   "id": "math-02-q3",
+   "courseId": "math12",
+   "lessonId": "math-02",
+   "questionKm": "$\\lim_{x\\to\\infty}\\dfrac1x$ ស្មើប៉ុន្មាន?",
+   "choices": [
+    "$0$",
+    "$1$",
+    "$\\infty$",
+    "$-1$"
+   ],
+   "answerIndex": 0,
+   "explanationKm": "ពេល $x$ កាន់តែធំ $\\dfrac1x$ កាន់តែខិតទៅ $0$។",
+   "difficulty": "easy"
+  },
+  {
+   "id": "math-02-q4",
+   "courseId": "math12",
+   "lessonId": "math-02",
+   "questionKm": "$\\lim_{x\\to0}\\dfrac{\\sin x}{x}$ ស្មើប៉ុន្មាន?",
+   "choices": [
+    "$0$",
+    "$1$",
+    "$\\infty$",
+    "មិនមាន"
+   ],
+   "answerIndex": 1,
+   "explanationKm": "នេះជាលីមីតគន្លឹះដែលស្មើ $1$។",
+   "difficulty": "medium"
+  },
+  {
+   "id": "math-02-q5",
+   "courseId": "math12",
+   "lessonId": "math-02",
+   "questionKm": "ឲ្យ $f(x)=x+1$ ពេល $x\\neq1$ និង $f(1)=3$។ តើ $f$ ជាប់ត្រង់ $x=1$ ដែរឬទេ?",
+   "choices": [
+    "ជាប់ ព្រោះ $f(1)$ មាន",
+    "ជាប់ ព្រោះលីមីតមាន",
+    "មិនជាប់ ព្រោះ $\\lim=2\\neq f(1)=3$",
+    "មិនអាចដឹង"
+   ],
+   "answerIndex": 2,
+   "explanationKm": "$\\lim_{x\\to1}f(x)=2$ តែ $f(1)=3$ មិនស្មើគ្នា ដូច្នេះមិនជាប់។",
+   "difficulty": "hard"
+  },
+  {
+   "id": "math-03-q1",
+   "courseId": "math12",
+   "lessonId": "math-03",
+   "questionKm": "ដេរីវេនៃ $f(x)=x^3$ គឺ?",
+   "choices": [
+    "$x^2$",
+    "$3x^2$",
+    "$3x$",
+    "$x^3$"
+   ],
+   "answerIndex": 1,
+   "explanationKm": "ប្រើ $(x^n)'=nx^{n-1}$ ជាមួយ $n=3$ ⇒ $3x^2$។",
+   "difficulty": "easy"
+  },
+  {
+   "id": "math-03-q2",
+   "courseId": "math12",
+   "lessonId": "math-03",
+   "questionKm": "ដេរីវេនៃ $\\sin x$ គឺ?",
+   "choices": [
+    "$\\cos x$",
+    "$-\\cos x$",
+    "$-\\sin x$",
+    "$\\tan x$"
+   ],
+   "answerIndex": 0,
+   "explanationKm": "$(\\sin x)'=\\cos x$។",
+   "difficulty": "easy"
+  },
+  {
+   "id": "math-03-q3",
+   "courseId": "math12",
+   "lessonId": "math-03",
+   "questionKm": "រកតម្លៃ $f'(2)$ ពេល $f(x)=x^2+3x$",
+   "choices": [
+    "$5$",
+    "$7$",
+    "$10$",
+    "$4$"
+   ],
+   "answerIndex": 1,
+   "explanationKm": "$f'(x)=2x+3$ ដូច្នេះ $f'(2)=4+3=7$។",
+   "difficulty": "medium"
+  },
+  {
+   "id": "math-03-q4",
+   "courseId": "math12",
+   "lessonId": "math-03",
+   "questionKm": "ដេរីវេនៃ $e^x$ គឺ?",
+   "choices": [
+    "$xe^{x-1}$",
+    "$e^{x-1}$",
+    "$e^x$",
+    "$\\ln x$"
+   ],
+   "answerIndex": 2,
+   "explanationKm": "អនុគមន៍ $e^x$ ជាអនុគមន៍តែមួយដែលដេរីវេរបស់វាស្មើខ្លួនឯង។",
+   "difficulty": "easy"
+  },
+  {
+   "id": "math-03-q5",
+   "courseId": "math12",
+   "lessonId": "math-03",
+   "questionKm": "ដេរីវេនៃ $g(x)=xe^x$ គឺ?",
+   "choices": [
+    "$e^x$",
+    "$xe^x$",
+    "$(x+1)e^x$",
+    "$(x-1)e^x$"
+   ],
+   "answerIndex": 2,
+   "explanationKm": "ក្បួនផលគុណ៖ $(uv)'=u'v+uv'$ ⇒ $1\\cdot e^x+x\\cdot e^x=(x+1)e^x$។",
+   "difficulty": "hard"
+  },
+  {
+   "id": "math-04-q1",
+   "courseId": "math12",
+   "lessonId": "math-04",
+   "questionKm": "$\\int 2x\\,dx$ ស្មើ?",
+   "choices": [
+    "$x^2+C$",
+    "$2x^2+C$",
+    "$2+C$",
+    "$x+C$"
+   ],
+   "answerIndex": 0,
+   "explanationKm": "$\\int2x\\,dx=2\\cdot\\dfrac{x^2}{2}+C=x^2+C$។",
+   "difficulty": "easy"
+  },
+  {
+   "id": "math-04-q2",
+   "courseId": "math12",
+   "lessonId": "math-04",
+   "questionKm": "$\\int x^2\\,dx$ ស្មើ?",
+   "choices": [
+    "$2x+C$",
+    "$\\dfrac{x^3}{3}+C$",
+    "$x^3+C$",
+    "$\\dfrac{x^2}{2}+C$"
+   ],
+   "answerIndex": 1,
+   "explanationKm": "$\\int x^n dx=\\dfrac{x^{n+1}}{n+1}+C$ ជាមួយ $n=2$។",
+   "difficulty": "easy"
+  },
+  {
+   "id": "math-04-q3",
+   "courseId": "math12",
+   "lessonId": "math-04",
+   "questionKm": "$\\int_0^1 2x\\,dx$ ស្មើ?",
+   "choices": [
+    "$0$",
+    "$1$",
+    "$2$",
+    "$\\dfrac12$"
+   ],
+   "answerIndex": 1,
+   "explanationKm": "$F(x)=x^2$ ⇒ $F(1)-F(0)=1-0=1$។",
+   "difficulty": "medium"
+  },
+  {
+   "id": "math-04-q4",
+   "courseId": "math12",
+   "lessonId": "math-04",
+   "questionKm": "$\\int\\cos x\\,dx$ ស្មើ?",
+   "choices": [
+    "$-\\sin x+C$",
+    "$\\sin x+C$",
+    "$\\cos x+C$",
+    "$-\\cos x+C$"
+   ],
+   "answerIndex": 1,
+   "explanationKm": "ព្រោះ $(\\sin x)'=\\cos x$។",
+   "difficulty": "easy"
+  },
+  {
+   "id": "math-04-q5",
+   "courseId": "math12",
+   "lessonId": "math-04",
+   "questionKm": "$\\int_0^2 3x^2\\,dx$ ស្មើ?",
+   "choices": [
+    "$4$",
+    "$6$",
+    "$8$",
+    "$12$"
+   ],
+   "answerIndex": 2,
+   "explanationKm": "$F(x)=x^3$ ⇒ $F(2)-F(0)=8-0=8$។",
+   "difficulty": "medium"
+  },
+  {
+   "id": "math-05-q1",
+   "courseId": "math12",
+   "lessonId": "math-05",
+   "questionKm": "បោះគ្រាប់ឡុកឡាក់ម្តង តើប្រូបាបចេញលេខគូប៉ុន្មាន?",
+   "choices": [
+    "$\\dfrac16$",
+    "$\\dfrac13$",
+    "$\\dfrac12$",
+    "$\\dfrac23$"
+   ],
+   "answerIndex": 2,
+   "explanationKm": "លេខគូមាន $2,4,6$ ($3$ ករណី) ក្នុង $6$ ករណី ⇒ $\\dfrac36=\\dfrac12$។",
+   "difficulty": "easy"
+  },
+  {
+   "id": "math-05-q2",
+   "courseId": "math12",
+   "lessonId": "math-05",
+   "questionKm": "បើ $P(A)=0{,}3$ នោះ $P(\\overline{A})$ ស្មើ?",
+   "choices": [
+    "$0{,}3$",
+    "$0{,}7$",
+    "$0{,}5$",
+    "$1{,}3$"
+   ],
+   "answerIndex": 1,
+   "explanationKm": "$P(\\overline A)=1-P(A)=1-0{,}3=0{,}7$។",
+   "difficulty": "easy"
+  },
+  {
+   "id": "math-05-q3",
+   "courseId": "math12",
+   "lessonId": "math-05",
+   "questionKm": "$C(5,2)$ ស្មើប៉ុន្មាន?",
+   "choices": [
+    "$5$",
+    "$10$",
+    "$20$",
+    "$25$"
+   ],
+   "answerIndex": 1,
+   "explanationKm": "$C(5,2)=\\dfrac{5!}{2!\\,3!}=\\dfrac{5\\cdot4}{2}=10$។",
+   "difficulty": "medium"
+  },
+  {
+   "id": "math-05-q4",
+   "courseId": "math12",
+   "lessonId": "math-05",
+   "questionKm": "បោះកាក់ $2$ ដង តើប្រូបាបចេញក្បាលទាំងពីរប៉ុន្មាន?",
+   "choices": [
+    "$\\dfrac14$",
+    "$\\dfrac12$",
+    "$\\dfrac13$",
+    "$\\dfrac34$"
+   ],
+   "answerIndex": 0,
+   "explanationKm": "ករណីអាចមាន $4$ (HH, HT, TH, TT) ករណីអំណោយ $1$ ⇒ $\\dfrac14$។",
+   "difficulty": "medium"
+  },
+  {
+   "id": "math-05-q5",
+   "courseId": "math12",
+   "lessonId": "math-05",
+   "questionKm": "ព្រឹត្តិការណ៍ $A,B$ ឯករាជ្យ $P(A)=0{,}5$, $P(B)=0{,}4$។ $P(A\\cap B)$ ស្មើ?",
+   "choices": [
+    "$0{,}9$",
+    "$0{,}1$",
+    "$0{,}2$",
+    "$0{,}45$"
+   ],
+   "answerIndex": 2,
+   "explanationKm": "ឯករាជ្យ ⇒ $P(A\\cap B)=0{,}5\\times0{,}4=0{,}2$។",
+   "difficulty": "hard"
+  },
+  {
+   "id": "ai-01-q1",
+   "courseId": "ai-engineer",
+   "lessonId": "ai-01",
+   "questionKm": "តើ Machine Learning មានទំនាក់ទំនងអ្វីជាមួយ AI?",
+   "choices": [
+    "ធំជាង AI",
+    "ជាផ្នែកមួយនៃ AI",
+    "មិនទាក់ទងគ្នា",
+    "ជាភាសាសរសេរកម្មវិធី"
+   ],
+   "answerIndex": 1,
+   "explanationKm": "AI ⊃ Machine Learning ⊃ Deep Learning។",
+   "difficulty": "easy"
+  },
+  {
+   "id": "ai-01-q2",
+   "courseId": "ai-engineer",
+   "lessonId": "ai-01",
+   "questionKm": "Supervised Learning ប្រើទិន្នន័យប្រភេទអ្វី?",
+   "choices": [
+    "គ្មាន label",
+    "មាន label",
+    "រូបភាពតែប៉ុណ្ណោះ",
+    "អត្ថបទតែប៉ុណ្ណោះ"
+   ],
+   "answerIndex": 1,
+   "explanationKm": "Supervised Learning រៀនពីឧទាហរណ៍ដែលមានចម្លើយត្រឹមត្រូវ (label) ជាប់មកជាមួយ។",
+   "difficulty": "easy"
+  },
+  {
+   "id": "ai-01-q3",
+   "courseId": "ai-engineer",
+   "lessonId": "ai-01",
+   "questionKm": "ការចាត់ថ្នាក់អ៊ីមែលថាជា spam ឬមិនមែន គឺជាបញ្ហាប្រភេទ៖",
+   "choices": [
+    "Classification",
+    "Clustering",
+    "Generation",
+    "Compression"
+   ],
+   "answerIndex": 0,
+   "explanationKm": "ដោយមាន label ពីរថ្នាក់ (spam / not spam) វាជា Classification។",
+   "difficulty": "medium"
+  },
+  {
+   "id": "ai-01-q4",
+   "courseId": "ai-engineer",
+   "lessonId": "ai-01",
+   "questionKm": "Inference មានន័យថា៖",
+   "choices": [
+    "ការបង្រៀនម៉ូដែល",
+    "ការប្រើម៉ូដែលដែលបានបង្រៀនដើម្បីទស្សន៍ទាយ",
+    "ការសម្អាតទិន្នន័យ",
+    "ការលុបម៉ូដែល"
+   ],
+   "answerIndex": 1,
+   "explanationKm": "Training = បង្រៀន, Inference = ប្រើទស្សន៍ទាយទិន្នន័យថ្មី។",
+   "difficulty": "medium"
+  },
+  {
+   "id": "ai-01-q5",
+   "courseId": "ai-engineer",
+   "lessonId": "ai-01",
+   "questionKm": "Overfitting គឺនៅពេលដែលម៉ូដែល៖",
+   "choices": [
+    "ទស្សន៍ទាយល្អលើទិន្នន័យបង្រៀន តែអន់លើទិន្នន័យថ្មី",
+    "មិនរៀនអ្វីសោះ",
+    "ទស្សន៍ទាយអន់គ្រប់ទិន្នន័យ",
+    "ប្រើពេលតិចពេក"
+   ],
+   "answerIndex": 0,
+   "explanationKm": "ម៉ូដែលចាំទិន្នន័យបង្រៀនពេក ទើបមិនអាច generalize ទៅទិន្នន័យថ្មី។",
+   "difficulty": "hard"
+  },
+  {
+   "id": "ai-02-q1",
+   "courseId": "ai-engineer",
+   "lessonId": "ai-02",
+   "questionKm": "LLM ត្រូវបានបង្រៀនដើម្បីធ្វើអ្វីជាចម្បង?",
+   "choices": [
+    "ទស្សន៍ទាយ token បន្ទាប់",
+    "ថតរូប",
+    "បង្រួមឯកសារ",
+    "រក IP"
+   ],
+   "answerIndex": 0,
+   "explanationKm": "ស្នូលនៃ LLM គឺទស្សន៍ទាយ token បន្ទាប់ម្តងមួយៗ។",
+   "difficulty": "easy"
+  },
+  {
+   "id": "ai-02-q2",
+   "courseId": "ai-engineer",
+   "lessonId": "ai-02",
+   "questionKm": "Token គឺជា៖",
+   "choices": [
+    "បំណែកអត្ថបទ (ពាក្យ ឬផ្នែកនៃពាក្យ)",
+    "ពាក្យសម្ងាត់",
+    "ប្រភេទ GPU",
+    "ឯកសារ PDF"
+   ],
+   "answerIndex": 0,
+   "explanationKm": "LLM ដំណើរការជាមួយ token ជាខ្នាតមូលដ្ឋាននៃអត្ថបទ។",
+   "difficulty": "easy"
+  },
+  {
+   "id": "ai-02-q3",
+   "courseId": "ai-engineer",
+   "lessonId": "ai-02",
+   "questionKm": "ស្ថាបត្យកម្មសំខាន់នៅពីក្រោយ LLM ទំនើបគឺ៖",
+   "choices": [
+    "CNN",
+    "Transformer",
+    "Decision Tree",
+    "K-Means"
+   ],
+   "answerIndex": 1,
+   "explanationKm": "Transformer ប្រើយន្តការ attention ដើម្បីយល់ទំនាក់ទំនងរវាងពាក្យ។",
+   "difficulty": "medium"
+  },
+  {
+   "id": "ai-02-q4",
+   "courseId": "ai-engineer",
+   "lessonId": "ai-02",
+   "questionKm": "Temperature ខ្ពស់ធ្វើឱ្យចម្លើយ៖",
+   "choices": [
+    "ស្ថិរភាពជាង",
+    "ចៃដន្យ/ច្នៃប្រឌិតជាង",
+    "ខ្លីជាង",
+    "លឿនជាង"
+   ],
+   "answerIndex": 1,
+   "explanationKm": "Temperature ខ្ពស់បង្កើនភាពចៃដន្យនៃការជ្រើស token។",
+   "difficulty": "medium"
+  },
+  {
+   "id": "ai-02-q5",
+   "courseId": "ai-engineer",
+   "lessonId": "ai-02",
+   "questionKm": "Hallucination នៅក្នុង LLM មានន័យថា៖",
+   "choices": [
+    "ម៉ូដែលបង្កើតព័ត៌មានស្តាប់ទៅពិត តែមិនពិត",
+    "ម៉ូដែលរត់លឿន",
+    "ម៉ូដែលបិទ",
+    "ម៉ូដែលបកប្រែបាន"
+   ],
+   "answerIndex": 0,
+   "explanationKm": "ត្រូវផ្ទៀងផ្ទាត់ចម្លើយ AI ជាមួយប្រភពជឿជាក់ជានិច្ច។",
+   "difficulty": "easy"
+  },
+  {
+   "id": "ai-03-q1",
+   "courseId": "ai-engineer",
+   "lessonId": "ai-03",
+   "questionKm": "Prompt ល្អគួរមានលក្ខណៈដូចម្តេច?",
+   "choices": [
+    "ខ្លីបំផុត",
+    "ច្បាស់លាស់ មានបរិបទ និងទម្រង់លទ្ធផល",
+    "ពោរពេញដោយពាក្យស្មុគស្មាញ",
+    "គ្មានតួនាទី"
+   ],
+   "answerIndex": 1,
+   "explanationKm": "ការបញ្ជាក់តួនាទី ភារកិច្ច បរិបទ និងទម្រង់ជួយឱ្យចម្លើយល្អ។",
+   "difficulty": "easy"
+  },
+  {
+   "id": "ai-03-q2",
+   "courseId": "ai-engineer",
+   "lessonId": "ai-03",
+   "questionKm": "Few-shot prompting គឺ៖",
+   "choices": [
+    "មិនដាក់ឧទាហរណ៍",
+    "ដាក់ឧទាហរណ៍ពីរបីក្នុង prompt",
+    "បង្រៀនម៉ូដែលឡើងវិញ",
+    "កាត់បន្ថយ token"
+   ],
+   "answerIndex": 1,
+   "explanationKm": "ឧទាហរណ៍ជួយឱ្យម៉ូដែលយល់ទម្រង់ និងស្ទីលដែលចង់បាន។",
+   "difficulty": "medium"
+  },
+  {
+   "id": "ai-03-q3",
+   "courseId": "ai-engineer",
+   "lessonId": "ai-03",
+   "questionKm": "Chain-of-Thought prompting សុំឱ្យម៉ូដែល៖",
+   "choices": [
+    "ឆ្លើយខ្លីបំផុត",
+    "គិតជាជំហានៗមុនឆ្លើយ",
+    "ឆ្លើយជាភាសាផ្សេង",
+    "ប្រើ temperature 2"
+   ],
+   "answerIndex": 1,
+   "explanationKm": "ការវែកញែកជាជំហានជួយបញ្ហាគណិតវិទ្យា និងតក្កវិទ្យា។",
+   "difficulty": "medium"
+  },
+  {
+   "id": "ai-03-q4",
+   "courseId": "ai-engineer",
+   "lessonId": "ai-03",
+   "questionKm": "ដើម្បីឱ្យកម្មវិធីអានចម្លើយ AI ងាយស្រួល គួរសុំឱ្យឆ្លើយជា៖",
+   "choices": [
+    "កំណាព្យ",
+    "ទម្រង់កំណត់ ដូចជា JSON",
+    "រូបភាព",
+    "សំឡេង"
+   ],
+   "answerIndex": 1,
+   "explanationKm": "ទម្រង់កំណត់ (JSON) ជួយឱ្យ parse និងផ្ទៀងផ្ទាត់ដោយកូដបាន។",
+   "difficulty": "easy"
+  },
+  {
+   "id": "ai-03-q5",
+   "courseId": "ai-engineer",
+   "lessonId": "ai-03",
+   "questionKm": "System prompt ប្រើសម្រាប់៖",
+   "choices": [
+    "កំណត់តួនាទី និងច្បាប់រួមរបស់ AI",
+    "បង្កើនល្បឿន GPU",
+    "រក្សាទុកទិន្នន័យ",
+    "លុបប្រវត្តិ"
+   ],
+   "answerIndex": 0,
+   "explanationKm": "System prompt កំណត់អត្តចរិត និងព្រំដែននៃការឆ្លើយរបស់ AI។",
+   "difficulty": "medium"
+  },
+  {
+   "id": "ai-04-q1",
+   "courseId": "ai-engineer",
+   "lessonId": "ai-04",
+   "questionKm": "RAG មកពីពាក្យអ្វី?",
+   "choices": [
+    "Retrieval-Augmented Generation",
+    "Random Access Graph",
+    "Rapid AI Growth",
+    "Recursive Agent Generator"
+   ],
+   "answerIndex": 0,
+   "explanationKm": "RAG = ទាញព័ត៌មានពាក់ព័ន្ធមកជួយបង្កើតចម្លើយ។",
+   "difficulty": "easy"
+  },
+  {
+   "id": "ai-04-q2",
+   "courseId": "ai-engineer",
+   "lessonId": "ai-04",
+   "questionKm": "Embedding គឺ៖",
+   "choices": [
+    "បំលែងអត្ថបទជាវ៉ិចទ័រលេខតំណាងអត្ថន័យ",
+    "បង្ហាប់ឯកសារ",
+    "បកប្រែភាសា",
+    "លាក់ទិន្នន័យ"
+   ],
+   "answerIndex": 0,
+   "explanationKm": "អត្ថន័យស្រដៀងគ្នានឹងមានវ៉ិចទ័រនៅជិតគ្នា។",
+   "difficulty": "medium"
+  },
+  {
+   "id": "ai-04-q3",
+   "courseId": "ai-engineer",
+   "lessonId": "ai-04",
+   "questionKm": "Vector Database ប្រើសម្រាប់៖",
+   "choices": [
+    "ស្វែងរកតាមភាពស្រដៀងគ្នានៃ embedding",
+    "រក្សាទុករូបភាពតែប៉ុណ្ណោះ",
+    "បង្កើនល្បឿនអ៊ីនធឺណិត",
+    "បង្រៀនម៉ូដែល"
+   ],
+   "answerIndex": 0,
+   "explanationKm": "វាស្វែងរកបំណែកឯកសារដែលអត្ថន័យជិតនឹងសំណួរបំផុត។",
+   "difficulty": "medium"
+  },
+  {
+   "id": "ai-04-q4",
+   "courseId": "ai-engineer",
+   "lessonId": "ai-04",
+   "questionKm": "ហេតុអ្វី RAG កាត់បន្ថយ hallucination បាន?",
+   "choices": [
+    "វាធ្វើឱ្យម៉ូដែលធំជាង",
+    "វាផ្តល់ប្រភពទិន្នន័យពិតក្នុង prompt",
+    "វាបិទ temperature",
+    "វាលុប token"
+   ],
+   "answerIndex": 1,
+   "explanationKm": "ម៉ូដែលឆ្លើយដោយផ្អែកលើឯកសារដែលបានទាញមក មិនមែនតែការចងចាំរបស់ខ្លួន។",
+   "difficulty": "hard"
+  },
+  {
+   "id": "ai-04-q5",
+   "courseId": "ai-engineer",
+   "lessonId": "ai-04",
+   "questionKm": "Chunking ក្នុង RAG គឺ៖",
+   "choices": [
+    "កាត់ឯកសារជាបំណែកតូចៗ",
+    "លុបឯកសារ",
+    "បំលែងជារូបភាព",
+    "បកប្រែឯកសារ"
+   ],
+   "answerIndex": 0,
+   "explanationKm": "បំណែកតូចជួយឱ្យទាញបានតែផ្នែកពាក់ព័ន្ធ ហើយសន្សំ token។",
+   "difficulty": "easy"
+  },
+  {
+   "id": "ai-05-q1",
+   "courseId": "ai-engineer",
+   "lessonId": "ai-05",
+   "questionKm": "ម៉ូដែលទស្សន៍ទាយត្រូវ ៩០ ក្នុង ១០០ ករណី។ Accuracy ស្មើប៉ុន្មាន?",
+   "choices": [
+    "9%",
+    "19%",
+    "90%",
+    "100%"
+   ],
+   "answerIndex": 2,
+   "explanationKm": "Accuracy = $90\\div100=90\\%$។",
+   "difficulty": "easy"
+  },
+  {
+   "id": "ai-05-q2",
+   "courseId": "ai-engineer",
+   "lessonId": "ai-05",
+   "questionKm": "ហេតុអ្វីត្រូវប្រើ test set ដាច់ដោយឡែក?",
+   "choices": [
+    "ដើម្បីឱ្យលឿន",
+    "ដើម្បីវាស់ការទស្សន៍ទាយលើទិន្នន័យដែលម៉ូដែលមិនធ្លាប់ឃើញ",
+    "ដើម្បីសន្សំទំហំ",
+    "ដើម្បីបង្កើនទិន្នន័យ train"
+   ],
+   "answerIndex": 1,
+   "explanationKm": "បើ test លើទិន្នន័យ train លទ្ធផលនឹងខុសពីការពិត (data leakage)។",
+   "difficulty": "medium"
+  },
+  {
+   "id": "ai-05-q3",
+   "courseId": "ai-engineer",
+   "lessonId": "ai-05",
+   "questionKm": "LLM-as-a-judge គឺ៖",
+   "choices": [
+    "ប្រើ LLM មួយទៀតវាយតម្លៃចម្លើយ",
+    "ប្រើមនុស្សតែប៉ុណ្ណោះ",
+    "ប្រើ accuracy តែប៉ុណ្ណោះ",
+    "មិនអាចប្រើបាន"
+   ],
+   "answerIndex": 0,
+   "explanationKm": "មានប្រយោជន៍ពេលចម្លើយបើកចំហ គ្មានចម្លើយត្រឹមត្រូវតែមួយ។",
+   "difficulty": "medium"
+  },
+  {
+   "id": "ai-05-q4",
+   "courseId": "ai-engineer",
+   "lessonId": "ai-05",
+   "questionKm": "Precision វាស់អ្វី?",
+   "choices": [
+    "ក្នុងចំណោមអ្វីដែលទស្សន៍ទាយវិជ្ជមាន មានប៉ុន្មានពិតជាវិជ្ជមាន",
+    "ក្នុងចំណោមវិជ្ជមានពិត រកឃើញប៉ុន្មាន",
+    "ល្បឿនម៉ូដែល",
+    "ទំហំម៉ូដែល"
+   ],
+   "answerIndex": 0,
+   "explanationKm": "Precision = TP ÷ (TP + FP)។ Recall = TP ÷ (TP + FN)។",
+   "difficulty": "hard"
+  },
+  {
+   "id": "ai-05-q5",
+   "courseId": "ai-engineer",
+   "lessonId": "ai-05",
+   "questionKm": "Benchmark គឺ៖",
+   "choices": [
+    "សំណុំតេស្តស្តង់ដារសម្រាប់ប្រៀបធៀបម៉ូដែល",
+    "ប្រភេទ GPU",
+    "ភាសាសរសេរកម្មវិធី",
+    "ម៉ូដែលថ្មី"
+   ],
+   "answerIndex": 0,
+   "explanationKm": "ប៉ុន្តែគួរវាយតម្លៃលើករណីប្រើប្រាស់ពិតរបស់អ្នកផងដែរ។",
+   "difficulty": "easy"
+  }
+ ]
+}

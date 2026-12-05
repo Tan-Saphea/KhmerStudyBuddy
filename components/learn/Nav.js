@@ -1,10 +1,12 @@
 "use client";
 import Link from "next/link";
 import { usePathname } from "next/navigation";
-import { BookOpen, BarChart3, Bot } from "lucide-react";
+import { BookOpen, BarChart3, Bot, PenLine, FlaskConical } from "lucide-react";
 
 export const NAV_ITEMS = [
   { href: "/learn", label: "មេរៀន", icon: BookOpen },
+  { href: "/quiz", label: "លំហាត់", icon: PenLine, FlaskConical },
+  { href: "/lab", label: "ពិសោធន៍", icon: FlaskConical },
   { href: "/progress", label: "ការរីកចម្រើន", icon: BarChart3 },
   { href: "/tutor", label: "គ្រូ AI", icon: Bot },
 ];

@@ -3,7 +3,7 @@ import { Target, MessageCircleQuestion, TrendingUp } from "lucide-react";
 import Mascot from "@/components/learn/Mascot";
 import SignInButton from "@/components/learn/SignInButton";
 import Card from "@/components/ui/Card";
-import { getSession } from "@/lib/auth";
+import { getSession, MOCK_LOGIN } from "@/lib/auth";
 
 const FEATURES = [
   { icon: Target, text: "សំណួរកម្រិតសមស្របនឹងសមត្ថភាពរបស់អ្នក" },
@@ -30,7 +30,7 @@ export default async function Welcome() {
           </li>
         ))}
       </ul>
-      <SignInButton />
+      <SignInButton mock={MOCK_LOGIN} />
     </main>
   );
 }
